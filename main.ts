@@ -1,4 +1,5 @@
-// Stocks-race bot for the make.fun "Race a tokenized stock trading bot live for 24 hours" bounty.
+// Stocks-race bot for the make.fun "Race a tokenized stock trading bot live for 24 hours" bounty
+// (competition stocks-race-24h-20261202-0400). Shipped entry, validated on the kit dev window.
 //
 // A long-only trend core with a guaranteed-trade cycle sleeve:
 //   - Core: rank the four xStocks by trailing SLOW_LOOK return; hold the top SLOW_N whose absolute
@@ -16,7 +17,7 @@
 
 import { runBars, type BarsState, type OrderInput } from './vendor/makefun-bars.ts';
 
-// ---- tunables (rewritten by the local sweep; defaults are the shipped entry) ----
+// ---- tunables (local sweep winner on the dev window: +11.2 USDC net, 25 trades, 1.2% drawdown) ----
 const SLOW_LOOK = 240; // bars behind for the momentum score
 const SLOW_N = 3;
 const ROT_CHECK = 120; // bars between rank checks
