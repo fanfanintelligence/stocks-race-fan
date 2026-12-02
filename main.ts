@@ -18,11 +18,11 @@ import { runBars, type BarsState, type OrderInput } from './vendor/makefun-bars.
 
 // ---- tunables (rewritten by the local sweep; defaults are the shipped entry) ----
 const SLOW_LOOK = 240; // bars behind for the momentum score
-const SLOW_N = 2; // symbols in the core
+const SLOW_N = 3;
 const ROT_CHECK = 120; // bars between rank checks
 const SLOW_W = 4600n; // weight target per core symbol (caps.max_weight_bps is 5000)
-const CYCLE_EVERY = 120; // bars between cycle sells
-const CYCLE_FRAC = 2000n; // bps of each position the cycle sells (20%)
+const CYCLE_EVERY = 180;
+const CYCLE_FRAC = 600n;
 const CASH_FLOOR = 500n; // bps of equity never spent
 const TRAIL_BPS = 600n; // stop under the best close since entry
 const HARD_STOP_BPS = 900n; // stop under cost
